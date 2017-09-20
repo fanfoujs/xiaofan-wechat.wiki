@@ -1,4 +1,18 @@
 # Home
 
-- 开发工具
-- 代码规范
+## VSCode
+
+### Required Extension
+
+- JavaScript Standard Style
+
+### User Settings
+
+```json
+"standard.autoFixOnSave": true,
+"standard.usePackageJson": true,
+"files.associations": {
+  "*.wxss": "css",
+  "*.wxml": "html"
+}
+```
