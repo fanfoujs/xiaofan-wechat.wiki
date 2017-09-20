@@ -1,3 +1,4 @@
-Welcome to the fanfou-weapp wiki!
+# Home
 
-To be written
+- 开发工具
+- 代码规范
